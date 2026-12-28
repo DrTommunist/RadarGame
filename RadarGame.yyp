@@ -21,10 +21,13 @@
   "resources":[
     {"id":{"name":"obj_display","path":"objects/obj_display/obj_display.yy",},},
     {"id":{"name":"obj_drone","path":"objects/obj_drone/obj_drone.yy",},},
+    {"id":{"name":"obj_mountain","path":"objects/obj_mountain/obj_mountain.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Macros","path":"scripts/Macros/Macros.yy",},},
     {"id":{"name":"spr_drone","path":"sprites/spr_drone/spr_drone.yy",},},
     {"id":{"name":"spr_led","path":"sprites/spr_led/spr_led.yy",},},
+    {"id":{"name":"spr_main_display","path":"sprites/spr_main_display/spr_main_display.yy",},},
+    {"id":{"name":"spr_mountain","path":"sprites/spr_mountain/spr_mountain.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

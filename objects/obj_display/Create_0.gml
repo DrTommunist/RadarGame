@@ -9,3 +9,5 @@ follow = obj_drone;
 x = obj_drone.x;
 y = obj_drone.y+(main_display_height/2)+(bordering/2);
 
+depth = obj_drone.depth - 1;
+

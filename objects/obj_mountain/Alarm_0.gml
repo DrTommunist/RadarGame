@@ -1,0 +1,2 @@
+visible = false;
+detected = false;

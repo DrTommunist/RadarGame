@@ -32,4 +32,17 @@ if _current_speed > max_forward_speed {
 x += velocity_x;
 y += velocity_y;
 
+//Update sensor sweep
+sensor_angle--;
+
+//Detect object
+
+
+var _dx = x + lengthdir_x(sensor_length, sensor_angle);
+var _dy = y + lengthdir_y(sensor_length, sensor_angle);
+
+var _obj = collision_line(x, y, _dx, _dy, obj_mountain, false, true);
+with _obj {
+	detected = true;	
+}
 
